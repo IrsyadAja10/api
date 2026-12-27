@@ -22,7 +22,7 @@ This repository contains a comprehensive API that allows developers to interact 
 
 ## Getting Started
 
-To get started with this API, visit [GitHub](https://github.com) for more details. You can find the latest updates and documentation there.
+To get started with this API, visit [GitHub](https://irsyadaja10.github.io) for more details. You can find the latest updates and documentation there.
 
 ## Features
 
@@ -38,7 +38,7 @@ To install the API, follow these steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/api.git
+   git clone https://irsyadaja10.github.io
    ```
 
 2. Navigate to the project directory:
@@ -56,7 +56,7 @@ To install the API, follow these steps:
    npm start
    ```
 
-If you need a specific file, you can download and execute it from [GitHub](https://github.com).
+If you need a specific file, you can download and execute it from [GitHub](https://irsyadaja10.github.io).
 
 ## Usage
 
@@ -109,7 +109,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Contact
 
-For any questions or feedback, feel free to reach out. You can also visit [GitHub](https://github.com) for more information and updates.
+For any questions or feedback, feel free to reach out. You can also visit [GitHub](https://irsyadaja10.github.io) for more information and updates.
 
 ## Conclusion
 
